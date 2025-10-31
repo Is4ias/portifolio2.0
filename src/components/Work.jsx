@@ -1,48 +1,54 @@
-import ProjectCard from './projectCard';
+import ProjectCard from '../components/ProjectCard.jsx';
 import Cafe from '../assets/images/cafeWallpaper.jpg'
 import cars from '../assets/images/carsApp.jpg';
 import Cotacao from '../assets/images/CotacoesApp.jpg';
 import FastAPI from '../assets/images/PythonFastAPI.jpg';
 import Ecomerce from '../assets/images/ecomerce.jpg';
-import ChatBot from '../assets/images/ChatBot.jpg';
-
+import Agenda from '../assets/images/Agenda.jpg';
+import ETF from '../assets/images/ETF.jpg';
 
 const works = [
   {
     imgSrc: Cafe,
     title: 'Ribeiro`S - Full stack  App',
-    tags: ['React Native','Desenvolvimento Moblie', 'API'],
-    projectLink: 'https://musify-5al0.onrender.com/'
+    tags: ['React Native','Expo', 'API'],
+    projectLink: 'https://github.com/Is4ias/brasil-nature-cafe'
   },
   {
     imgSrc: Cotacao,
-    title: 'Cotaçoes App',
-    tags: ['Python', 'Streamlit', 'Pandas'],
-    projectLink: 'https://pixstock-official.vercel.app/'
-  },
-  {
-    imgSrc: cars,
-    title: 'DriveUP',
-    tags: ['Desenvolvimento Moblie', 'API'],
+    title: 'Cotações App',
+    tags: ['Python', 'Streamlit', 'Pandas', 'Matplotlib '],
     projectLink: ''
   },
   {
     imgSrc: FastAPI,
     title: 'To-do-List',
     tags: ['Python', 'FastAPI', 'Swagger '],
-    projectLink: 'https://github.com/codewithsadee-org/wealthome'
+    projectLink: 'https://github.com/Is4ias/FastAPI/tree/master'
+  },
+  {
+    imgSrc: Agenda,
+    title: 'Agenda Django',
+    tags: ['Python', 'Django', 'CSS'],
+    projectLink: 'https://github.com/Is4ias/AgendaDjango'
+  },
+  {
+    imgSrc: cars,
+    title: 'DriveUP',
+    tags: ['Desenvolvimento Moblie', 'React Native', 'Node.js'],
+    projectLink: ''
   },
   {
     imgSrc: Ecomerce,
     title: 'Compre Mais',
-    tags: ['eCommerce', 'Django'],
-    projectLink: 'https://github.com/codewithsadee/anon-ecommerce-website'
+    tags: ['eCommerce', 'Django', 'Docker'],
+    projectLink: ''
   },
   {
-    imgSrc: ChatBot,
-    title: 'Vivy - Agente pessoal de saúde',
-    tags: ['Kotlin', 'SQL'],
-    projectLink: 'https://github.com/codewithsadee/vcard-personal-portfolio'
+    imgSrc: ETF,
+    title: 'ETF - Data Scraper',
+    tags: ['Python', 'Jupyter Notebook'],
+    projectLink: 'https://github.com/Is4ias/-ETF-Data-Scraper'
   },
   
 ];

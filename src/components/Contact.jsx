@@ -42,12 +42,11 @@ const Contact = () => {
   return (
     <section 
     id="contact"
-    className="section"
+    className="container with-header min-h-screen"
     >
-        <div className="container lg:grid lg:grid-cols-2
-        lg:items-stretch pt-20">
-            <div className="mb-10 lg:mb-0 lg:flex lg:flex-col">
-                <h2 className="headline-2 lg:max-w-[12ch] reveal-up">
+        <div className="lg:grid lg:grid-cols-2 lg:items-stretch">
+            <div className="mb-10 lg:mb-0 lg:flex lg:flex-col lg:items-stretch">
+                <h2 className="headline-2 reveal-up pt-20">
                     Meu contato para colaboração
                 </h2>
 
@@ -77,10 +76,10 @@ const Contact = () => {
             <form 
             action="https://getform.io/f/aqoenrga" 
             method="POST"
-            className="xl:pl-10 2xl:pl-20"
+            className="section xl:pl-10 2xl:pl-20 md:pr-10"
             >
 
-                <div className="md:grid md:items-center md:grid-cols-2 md:gap-16">
+                <div className="md:grid md:items-center md:grid-cols-2 md:gap-10">
                     <div className="mb-4">
                         <label 
                         htmlFor="name" 

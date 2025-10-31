@@ -20,7 +20,7 @@ const About = () => {
             <h2 className="headline-2">Sobre mim</h2>
             <div className='bg-zinc-800/50 p-7 rounded-2xl md:p-12 mt-14 reveal-up'>
                 <p className="text-zinc-300 mb-4 leading-relaxed text-sm md:text-base">
-                    Sou um jovem profissional graduado em Análise de Desenvolvimento de Sistemas pela 
+                    Sou um jovem de 21 anos graduado em Análise de Desenvolvimento de Sistemas pela 
                     Universidade Estácio. Desde o início da minha jornada acadêmica, 
                     me apaixonei pelo mundo da programação e, ao longo dos anos direcionei 
                     meu foco para o desenvolvimento Backend, com uma forte afinidade por 

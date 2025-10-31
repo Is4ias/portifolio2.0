@@ -1,8 +1,6 @@
-import React from 'react'
 import FotoPessoal from '../assets/AdobeExpress.png'
 import { ButtonPrimary, ButtonOutline } from './Button'
-import FotoPequena from '../assets/isaiasChatGPT.png'
-import Curriculo from '../assets/public/curriculo/curriculo-isaias-BACKEND.pdf'
+
 
 
 const Hero = () => {
@@ -28,7 +26,7 @@ const Hero = () => {
 
                 <div className='flex justify-center mt-6 md:justify-center gap-5'>
                     <ButtonPrimary
-                        href={Curriculo}
+                        href={"/curriculo-isaias-BACKEND.pdf"}
                         target='_blank'
                         label="Download CV"
                         icon="download"

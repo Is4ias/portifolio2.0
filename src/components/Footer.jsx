@@ -12,13 +12,6 @@ const Footer = () => {
             <h2 className='headline-1 mb-8 lg:max-w-[12ch] reveal-up'>
               Vamos trabalhar juntos hoje!
             </h2>
-
-            <ButtonPrimary
-              href="mailto:isaias02dev@gmail.com"
-              label="Iniciar projeto"
-              icon="chevron_right"
-              classes="reveal-up"
-            />
           </div>
         </div>
 
@@ -29,8 +22,8 @@ const Footer = () => {
           >
             <img
               src={Logo}
-              width={40}
-              height={40}
+              width={50}
+              height={50}
               alt='Logo'
             />
           </a>

@@ -1,26 +1,26 @@
-import React from "react"
-import { Briefcase, MapPin, Calendar, Linkedin } from "lucide-react"
-import { FaFigma, FaFileExcel } from "react-icons/fa";  // Figma e Excel
+import { MapPin, Calendar, Linkedin } from "lucide-react"
+import { FaFigma, FaFileExcel } from "react-icons/fa"; 
 import { SiPostgresql } from "react-icons/si";
+import { AiOutlineBarChart } from "react-icons/ai";
 import SkillCard from "./SkillCard";
 
 export default function ExperienciaProfissional() {
 
   const skills = [
     {
-      imgSrc: <FaFigma className="text-red-400 text-5xl animate-pulse" />,
-      label: "Figma",
-      desc: "Ferramenta de design UI/UX"
-    },
-    {
       imgSrc: <FaFileExcel className="text-green-600 text-5xl animate-pulse" />,
       label: "Excel",
       desc: "Planilhas e análise de dados"
     },
     {
+      imgSrc: <AiOutlineBarChart className="text-yellow-300 text-5xl animate-pulse" />,
+      label: "PowerBI",
+      desc: "Ferramenta de Business Intelligence"
+    },
+    {
       imgSrc: <SiPostgresql className="text-blue-500 text-5xl animate-pulse" />,
       label: "PostgreSQL",
-      desc: "Banco de dados relacional"
+      desc: "BD relacional"
     },
     {
       imgSrc: <FaFigma className="text-red-400 text-5xl animate-pulse" />,
@@ -33,8 +33,8 @@ export default function ExperienciaProfissional() {
   return (
     <section 
       id="experience" 
-      className="container with-header bg-zinc-900 w-full min-h-screen text-white">
-      <div className="max-w-6xl mx-auto md:pt-20">
+      className="container with-header w-full min-h-screen text-white">
+      <div className="max-w-6xl mx-auto with-header">
           <h2 className="headline-2 text-2xl md:text-3xl font-bold mb-2">
             Experiência Profissional
           </h2>
@@ -95,7 +95,7 @@ export default function ExperienciaProfissional() {
               </h4>
 
               <div className="grid gap-3">
-                {skills.map(({ imgSrc, label, desc}, index) => (
+                {skills.map(({imgSrc, label, desc}, index) => (
                   <SkillCard
                     key={index}
                     imgSrc={imgSrc}
