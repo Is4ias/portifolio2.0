@@ -1,11 +1,10 @@
 import React from 'react'
-import { ButtonPrimary } from './Button';
 import Logo from '../assets/IsaiasR.png'
 
 
 const Footer = () => {
   return (
-    <footer className='section'>
+    <footer className=''>
       <div className="container">
         <div className="lg:grid lg:grid-cols-2">
           <div className="mb-10">
