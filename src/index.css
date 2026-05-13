@@ -6,18 +6,24 @@ html {
   overflow-x: hidden;
 }
 
+:root {
+  --color-primary: #C50337;
+  --color-dark: #02060E;
+  --color-wine: #3A0215;
+  --color-accent: #FF4D6D;
+  --color-light: #E5E5E5;
+  --color-gray: #a1a1a1;
+}
+
 body {
-  @apply bg-zinc-900 text-zinc-50;
+  @apply min-h-screen bg-gradient-to-br from-[var(--color-dark)] via-[var(--color-wine)] to-[var(--color-primary)] text-[var(--color-light)];
   overflow-x: hidden;
 }
 
 .with-header {
-  padding-top: 10rem; /* mesma altura do header */
+  padding-top: 5rem; /* mesma altura do header */
 }
 
-.with-header {
-  padding-top: 7rem;
-}
 
 /*typography*/
 .headline-1,
@@ -68,7 +74,7 @@ body {
 }
 
 .reveal-up {
-  @apply translate-y-20 opacity-0
+  @apply translate-y-30 opacity-0
 }
 
 
@@ -123,7 +129,7 @@ body {
 }
 
 .btn-secondary {
-  @apply bg-zinc-50 text-zinc-900 active:bg-zinc-50/80
+  @apply bg-zinc-50 text-[light] active:bg-zinc-50/80
 }
 
 .btn .material-symbols-rounded {
@@ -135,7 +141,7 @@ body {
 }
 
 .btn-primary {
-  @apply h-11 bg-sky-400 text-zinc-950 hover:bg-sky-300 active:bg-green-400 
+  @apply h-11 bg-[var(--color-primary)] text-[var(--color-light)] hover:bg-[var(--color-wine)] active:bg-[var(--color-primary)] 
 }
 
 .btn-outline {
@@ -147,11 +153,15 @@ body {
 .label {
   @apply block text-zinc-200 text-sm font-normal mb-2
 }
+.box-label {
+  @apply bg-gradient-to-br from-[var(--color-dark)] via-[var(--color-wine)] text-[var(--color-light)] 
+  shadow-2xl p-7 rounded-2xl md:p-12 mt-14 text-2xl 
+}
 
 .text-field {
-  @apply block outline-none w-full px-3 py-3 text-sm bg-zinc-800 rounded-xl 
-  ring-2 ring-inset ring-transparent transition-shadow hover:ring-sky-300 
-  focus:ring-sky-400 focus:ring-2 text-white 
+  @apply block outline-none w-full px-3 py-3 text-sm bg-[#02060E] rounded-xl 
+  ring-2 ring-inset ring-transparent transition-shadow hover:ring-[#FF4D6D]
+  focus:ring-[#E5E5E5] focus:ring-2 text-white
 }
 
 .text-field::placeholder {

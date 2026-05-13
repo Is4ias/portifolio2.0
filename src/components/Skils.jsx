@@ -82,10 +82,14 @@ const skillItem = [
 
 const Skills = () => {
   return (
-    <section id="hardSkills" className="section">
-      <div className="container with-header lg:pt-10 md:pt-8">
-        <h2 className="headline-2 reveal-up">Linguagens & Ferramentas</h2>
-        <p className="text-zinc-400 mb-8 max-w-[50ch]">
+    <section 
+      id="hardSkills" 
+      className="section min-h-screen"
+      >
+
+      <div className="container reveal-up with-header lg:pt-10 md:pt-8">
+        <h2 className="headline-2">Linguagens & Ferramentas</h2>
+        <p className="text-[var(--color-light)] mb-10 font-extralight max-w-[50ch]">
           Descubra as ferramentas e tecnologias poderosas que uso para criar sites e aplicativos e sistemas.
         </p>
 

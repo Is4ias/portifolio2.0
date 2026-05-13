@@ -10,6 +10,13 @@ export default {
       animation: {
         'spin-slow': 'spin 6s linear infinite',
       },
+      colors: {
+        primary: '#C50337', 
+        dark: "#02060E", 
+        wine: "#3A0215", 
+        accent: "#FF4D6D",
+        light: "#E5E5E5",
+      }
     },
   },
   plugins: [tailwindScrollbar],

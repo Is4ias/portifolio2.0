@@ -11,15 +11,15 @@ const Header = () => {
      items-center z-40 backdrop-blur-md shadow-md'>
 
         <div className='max-w-screen-2xl w-full mx-auto px-4 
-        flex justify-between items-center md:px-6 md:grid md:grid-cols-[1fr_3fr_1fr]'>
-            <a href='/' className='logo'>
+        flex justify-center items-center md:px-6'>
+            {/* <a href='/' className='logo'>
                 <img 
                     src={Logo}
                     width={60} 
                     height={60}
                     alt='Isaías Ribeiro'
                 />
-            </a>
+            </a> */}
            
            <div className="md:flex flex-1 justify-center">
                 <Navbar navOpen={navOpen}/>

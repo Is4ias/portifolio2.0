@@ -59,12 +59,17 @@ const Work = () => {
   return (
     <section
       id='work'
-      className='section'
+      className='section min-h-screen'
       >
         <div className="container">
           <h2 className="headline-2 with-header mb-8 lg:pt-5 md:pt-8 reveal-up">
             Meus projetos
           </h2>
+          <p className="text-[var(--color-light)] mb-10 font-extralight max-w-[50ch]">
+            Descubra os projetos e tecnologias poderosas que uso para criar 
+            sites e aplicativos e sistemas.
+          </p>
+          
 
           <div className="grid gap-x-4 gap-y-5 
           grid-cols-[repeat(auto-fill,_minmax(280px,_1fr))]">

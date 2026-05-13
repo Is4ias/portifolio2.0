@@ -47,7 +47,6 @@ const App = () => {
       <Expirence/>
       <Contact/>
     </main>
-    <Footer/>
     </ReactLenis>
   )
   
